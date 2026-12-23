@@ -20,6 +20,8 @@ The practical exercise takes place after the end of the lecture period (13 Febru
 
 Read the general remarks at the start of each project description before you begin.
 
+**Groups, deadlines, report and presentation: see [GUIDELINES.md](GUIDELINES.md).**
+
 ## Getting the files
 
 Either click **Code → Download ZIP** on this page, or
