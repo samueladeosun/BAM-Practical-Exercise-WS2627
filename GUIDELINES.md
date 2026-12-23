@@ -25,7 +25,7 @@
 
 ## Use of AI tools
 
-You are welcome to use AI tools, for example for writing code, finding bugs or improving your language. Please state briefly in your report what you used them for. What matters is that you understand your project: in the presentation, both of you should be able to explain your method, your code and your results.
+You are encouraged to use AI tools (ChatGPT, Gemini, Copilot, Claude, etc.). They are good at writing code and can help a lot with your project. However, you still have to understand your code and what might go wrong when it runs, and you must know the mathematics behind your method. In the presentation, both of you should be able to explain your method, your code and your results. Please state briefly in your report what you used AI tools for.
 
 ## Passing
 
