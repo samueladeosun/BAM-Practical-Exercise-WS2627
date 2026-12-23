@@ -3,6 +3,7 @@
 ## Groups and topics
 
 - Work in groups of two. Each project is given to only one group, on a **first come, first served** basis.
+- Check which projects are still free in [PROJECTS.md](PROJECTS.md).
 - To register, send the two names with **two preferred projects** in order of preference to samuel.adeosun@stochastik.uni-freiburg.de. If one of them is still free, it is yours: you receive a confirmation by email and can start working right away. If both are already taken, you will be offered a free project.
 - You can register as soon as the projects are online. The last day to register is **Wednesday 13 January 2027**.
 - If you have no partner by then, send your name and two preferred projects anyway. You will be paired with another student.

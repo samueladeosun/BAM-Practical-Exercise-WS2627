@@ -22,6 +22,8 @@ Read the general remarks at the start of each project description before you beg
 
 **Groups, deadlines, report and presentation: see [GUIDELINES.md](GUIDELINES.md).**
 
+**Which projects are still free: see [PROJECTS.md](PROJECTS.md).**
+
 ## Getting the files
 
 Either click **Code → Download ZIP** on this page, or
