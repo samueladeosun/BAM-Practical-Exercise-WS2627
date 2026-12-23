@@ -25,7 +25,7 @@
 
 ## Use of AI tools
 
-You may use AI tools for language and for fixing bugs. The ideas, the analysis and the explanations must be your own. State in your report what you used AI tools for. In the presentation you will be asked about your work. If you cannot explain something you submitted, that counts against you.
+You are welcome to use AI tools, for example for writing code, finding bugs or improving your language. Please state briefly in your report what you used them for. What matters is that you understand your project: in the presentation, both of you should be able to explain your method, your code and your results.
 
 ## Passing
 
