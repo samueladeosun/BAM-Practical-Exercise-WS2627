@@ -15,7 +15,7 @@
 
 - Due **Thursday 18 February 2027**, as a PDF in your repository.
 - Keep it concise: as a guide, at most 8 pages including figures. Write in English.
-- You may use the template in [report_template/](report_template/). The report should state the question, the method and the relevant results from the lecture, your results with figures and tables, and a discussion including limitations.
+- You may use one of the two templates in [report_template/](report_template/). The report should state the question, the method and the relevant results from the lecture, your results with figures and tables, and a discussion including limitations.
 - Your code must be in the repository, and it must reproduce your figures and tables. Explain in a short README how to run it.
 
 ## Presentation

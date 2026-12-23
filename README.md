@@ -40,7 +40,12 @@ If you are new to programming, see the course [Python for Data Analysis](https:/
 
 ## Report
 
-A LaTeX template is in [report_template/](report_template/). You may use it, or another layout as long as your report contains the same information.
+There are two LaTeX templates in [report_template/](report_template/). Choose one:
+
+- [`report_simple.tex`](report_template/report_simple.tex): a plain report with the required sections.
+- [`report_article.tex`](report_template/report_article.tex): an article layout with abstract, key words, and examples of an algorithm, figures with subfigures, a table and a theorem.
+
+Both compile with `pdflatex` or on Overleaf (upload the file and compile). You may use another layout as long as your report contains the same information.
 
 ## Data sources
 

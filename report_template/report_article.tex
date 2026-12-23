@@ -1,0 +1,166 @@
+% Report template (article style) for the BAM practical exercise, WS 2026/27.
+% Replace the sample content by your own. At most 8 pages including figures.
+\documentclass[11pt,a4paper]{article}
+
+% ---------------- Page layout ----------------
+\usepackage[left=1.05in,right=1.05in,top=1in,bottom=1in]{geometry}
+\usepackage{setspace}\setstretch{1.05}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+
+% ---------------- Mathematics, figures, tables, algorithms ----------------
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage[caption=false,font=normalsize,labelfont=sf,textfont=sf]{subfig}
+\usepackage{booktabs}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!60!black]{hyperref}
+
+% ---------------- Title, authors, project ----------------
+\newcommand{\mytitle}{Why can an airport with fewer links rank higher?}
+\newcommand{\myauthors}{First Name Surname and First Name Surname}
+\newcommand{\myproject}{Basics in Applied Mathematics, WS 2026/27 \,\textperiodcentered\,
+  Part I: Numerics, Project 4}
+\newcommand{\mykeywords}{power iteration; PageRank; eigenvalues; convergence rate}
+
+% ---------------- Style ----------------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\fancyfoot[C]{\small \mytitle}
+\fancyfoot[R]{\small \thepage}
+\titleformat{\section}{\normalfont\bfseries\large}{\thesection.}{0.6em}{}
+\titleformat{\subsection}{\normalfont\bfseries\normalsize}{\thesubsection.}{0.6em}{}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+
+\begin{document}
+
+% ---------------- Title block ----------------
+\thispagestyle{fancy}
+\begin{center}
+  {\Large\bfseries \mytitle\par}
+  \vspace{0.8em}
+  {\normalsize \myauthors\par}
+  \vspace{0.3em}
+  {\small \myproject\par}
+\end{center}
+\noindent\rule{\textwidth}{0.4pt}\par\vspace{0.6em}
+
+\noindent\small\textbf{Abstract.}\ In four or five sentences: the question,
+the method, the main result and what it means. Write it last.\par
+\vspace{0.5em}
+\noindent\textbf{Key words:} \mykeywords\par\normalsize
+\vspace{0.4em}
+\noindent\rule{\textwidth}{0.4pt}\par\vspace{0.6em}
+
+% =========================================================
+\section{Question}
+State the question of your project in your own words and why it is
+interesting. Cite the lecture notes \cite{notes} or other sources where
+needed.
+
+% =========================================================
+\section{Method}
+Describe the model and the method, with the results from the lecture that
+you use and their assumptions. Displayed equations are numbered:
+\begin{equation}\label{eq:pagerank}
+  x = \alpha P x + \frac{1-\alpha}{n}\,\mathbf{1}, \qquad 0<\alpha<1 .
+\end{equation}
+
+\begin{theorem}[Convergence of power iteration]\label{thm:power}
+If $|\lambda_1| > |\lambda_2| \ge \dots$, the iterates of
+Algorithm~\ref{alg:power} converge to an eigenvector for $\lambda_1$, with
+error of order $|\lambda_2/\lambda_1|^k$.
+\end{theorem}
+
+Give the methods you implemented as an algorithm, as in
+Algorithm~\ref{alg:power}.
+
+\begin{algorithm}[H]
+\caption{Power iteration}
+\label{alg:power}
+\begin{algorithmic}[1]
+\Require matrix $A\in\mathbb{R}^{n\times n}$, start vector $x_0\ne 0$,
+  tolerance $\varepsilon>0$
+\Ensure approximate eigenvector $x$ for the dominant eigenvalue
+\State $x \gets x_0/\|x_0\|$
+\Repeat
+  \State $y \gets A x$
+  \State $x_{\text{new}} \gets y/\|y\|$
+  \State $\delta \gets \|x_{\text{new}} - x\|$, \quad $x \gets x_{\text{new}}$
+\Until{$\delta < \varepsilon$}
+\State \Return $x$
+\end{algorithmic}
+\end{algorithm}
+
+% =========================================================
+\section{Results}
+Present your experiments. Every figure and table is referred to and discussed
+in the text, e.g.\ Figure~\ref{fig:single}, Figure~\ref{fig:sub} and
+Table~\ref{tab:error}. Label axes, give units and state the error measure.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.7\linewidth]{example-image}
+\caption{One figure. Replace \texttt{example-image} by your own file,
+e.g.\ \texttt{figures/error.pdf}.}
+\label{fig:single}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\subfloat[Error against iteration count]{%
+  \includegraphics[width=0.45\linewidth]{example-image-a}\label{fig:subA}}
+\hfill
+\subfloat[Ranking of the top 20 airports]{%
+  \includegraphics[width=0.45\linewidth]{example-image-b}\label{fig:subB}}
+\caption{Two figures side by side.}
+\label{fig:sub}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{Errors and experimental order of convergence (sample numbers).}
+\label{tab:error}
+\begin{tabular}{rcc}
+\toprule
+$h$ & error $e_h$ & EOC $=\log_2(e_h/e_{h/2})$ \\
+\midrule
+$1/8$  & $8.0\cdot 10^{-2}$ & 2.00 \\
+$1/16$ & $2.0\cdot 10^{-2}$ & 2.00 \\
+$1/32$ & $5.0\cdot 10^{-3}$ & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% =========================================================
+\section{Discussion}
+What do the results show, and do they agree with the theory, e.g.\
+Theorem~\ref{thm:power} and \eqref{eq:pagerank}? Discuss limitations,
+failures and what you would try next.
+
+% =========================================================
+\section*{Reproducibility and use of AI tools}
+Link to your repository and say how to reproduce each figure and table
+(files, commands, random seeds). State what you used AI tools for.
+
+% ---------------- References ----------------
+\begin{thebibliography}{9}
+\bibitem{notes}
+D.~Salimova, P.~Pfaffelhuber and S.~Buchwald,
+\newblock \emph{Basics in Applied Mathematics}, lecture notes,
+University of Freiburg, WS 2026/27.
+
+\bibitem{trefethen}
+L.~N.~Trefethen and D.~Bau,
+\newblock \emph{Numerical Linear Algebra},
+SIAM, 1997.
+\end{thebibliography}
+
+\end{document}
