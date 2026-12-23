@@ -48,4 +48,6 @@ See [Numerics/data/README.txt](Numerics/data/README.txt). The airport and route 
 
 ## Contact
 
-Samuel A. Adeosun, Department of Mathematical Stochastics. Questions about the content of a project go to the lecturer of that part.
+Samuel A. Adeosun (samuel.adeosun@stochastik.uni-freiburg.de), Department of Mathematical Stochastics, coordinates the practical exercise. For organisational questions and help with your project, come to the consultation hours or write to him.
+
+For questions about the content of a project, you may also write to the lecturer of that part. Please put Samuel in copy, so that he can follow up in the consultation hours.
