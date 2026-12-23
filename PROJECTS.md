@@ -22,7 +22,7 @@ The projects will be added soon.
 
 | Track | Project | Status |
 |---|---|---|
-| I | Hand-written digits classification with stochastic gradient descent | free |
+| I | Hand-written digits classification with stochastic gradient descent | **taken** |
 | II | The hanging chain problem with the conjugate gradient method | free |
 | III | Image denoising with the conjugate gradient method | free |
 | IV | Coulomb crystals: trapped charges and the heavy-ball method | free |
