@@ -32,7 +32,7 @@ The Numerics helper `starter.py` expects the `data/` folder next to it. Keep the
 
 ## Python
 
-The projects use Python with NumPy, SciPy and Matplotlib. If you have not installed Python, you can work in the browser with [Google Colab](https://colab.research.google.com) or [JupyterLite](https://jupyter.org/try-jupyter/lab). Upload the files you need.
+The projects use Python with NumPy, SciPy and Matplotlib (Optimization Track I also uses scikit-learn for the data set). If you have not installed Python, you can work in the browser with [Google Colab](https://colab.research.google.com) or [JupyterLite](https://jupyter.org/try-jupyter/lab). Upload the files you need.
 
 If you are new to programming, see the course [Python for Data Analysis](https://pfaffelh.github.io/python_for_data/).
 
