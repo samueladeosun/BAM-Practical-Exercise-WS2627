@@ -2,9 +2,11 @@
 
 ## Groups and topics
 
-- Work in groups of two. Find a partner and send the two names, with **two preferred projects** in order of preference, by **Wednesday 13 January 2027** to samuel.adeosun@stochastik.uni-freiburg.de.
-- If you have no partner by then, send your name and preferences anyway. You will be paired with another student.
-- Groups and topics are done on a first come first serve basis and final announcement of all group will be done latest by **Friday 15 January 2027**. Each project is given to only one group; preferences are followed as far as possible.
+- Work in groups of two. Each project is given to only one group, on a **first come, first served** basis.
+- To register, send the two names with **two preferred projects** in order of preference to samuel.adeosun@stochastik.uni-freiburg.de. If one of them is still free, it is yours: you receive a confirmation by email and can start working right away. If both are already taken, you will be offered a free project.
+- You can register as soon as the projects are online. The last day to register is **Wednesday 13 January 2027**.
+- If you have no partner by then, send your name and two preferred projects anyway. You will be paired with another student.
+- The complete list of groups and projects is announced by **Friday 15 January 2027**.
 
 ## Working on the project
 
