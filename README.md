@@ -4,7 +4,7 @@ Materials for the practical exercise (Praktische Übung) of *Basics in Applied M
 
 Course page: https://pfaffelh.github.io/hp/2026WS_BAM.html. All dates, the assignment of topics and other announcements are published there.
 
-## How the practical exercise works
+## How to obtain the Studienleistung
 
 Each lecturer provides a list of projects. You work in groups of two. Each group is assigned one project, writes a joint report and gives a presentation. Passing the practical exercise is part of the Studienleistung for BAM.
 
