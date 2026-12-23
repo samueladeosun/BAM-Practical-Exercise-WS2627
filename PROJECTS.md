@@ -8,7 +8,7 @@ Each project is given to only one group (see [GUIDELINES.md](GUIDELINES.md)). Ch
 |---|---|---|---|
 | 1 | A heated plate | Dense and sparse solvers | free |
 | 2 | The Keeling curve | Householder QR | free |
-| 3 | Reading blurred text | Truncated SVD | free |
+| 3 | Reading blurred text | Truncated SVD | **taken** |
 | 4 | Ranking airports | Power iteration | free |
 | 5 | More data, worse results? | Lagrange polynomials | free |
 | 6 | A pendulum clock | Composite quadrature | free |
