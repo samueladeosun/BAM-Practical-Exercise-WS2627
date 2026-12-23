@@ -4,7 +4,7 @@
 
 - Work in groups of two. Find a partner and send the two names, with **two preferred projects** in order of preference, by **Wednesday 13 January 2027** to samuel.adeosun@stochastik.uni-freiburg.de.
 - If you have no partner by then, send your name and preferences anyway. You will be paired with another student.
-- Groups and topics are announced by **Friday 15 January 2027**. Each project is given to at most two groups, and preferences are followed as far as possible.
+- Groups and topics are announced by **Friday 15 January 2027**. Each project is given to only one group, so preferences are followed as far as possible.
 
 ## Working on the project
 
