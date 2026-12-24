@@ -15,7 +15,7 @@ The practical exercise takes place after the end of the lecture period (13 Febru
 | Part | Lecturer | Material |
 |---|---|---|
 | I – Numerics | JProf. Dr. Diyora Salimova | [Numerics/](Numerics/) – project descriptions, `starter.py`, data |
-| II – Probability | Prof. Dr. Peter Pfaffelhuber | [Probability/](Probability/) – coming soon |
+| II – Probability | Prof. Dr. Peter Pfaffelhuber | [Probability/](Probability/) – project descriptions |
 | III – Optimization | Dr. Simon Buchwald | [Optimization/](Optimization/) – project tracks |
 
 Read the general remarks at the start of each project description before you begin.

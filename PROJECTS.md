@@ -16,7 +16,14 @@ Each project is given to only one group (see [GUIDELINES.md](GUIDELINES.md)). Ch
 
 ## Part II – Probability
 
-The projects will be added soon.
+| No. | Project | Programming | Mathematics | Status |
+|---|---|---|---|---|
+| 1 | The coupon collector: how expensive is a sticker album? | 1/5 | 2/5 | free |
+| 2 | How random is a random number generator? | 2/5 | 3/5 | free |
+| 3 | Random walks and the gambler’s ruin | 3/5 | 4/5 | free |
+| 4 | The number of comparisons in Quicksort | 3/5 | 4/5 | free |
+| 5 | Random graphs and the giant component | 4/5 | 3/5 | free |
+| 6 | 100 prisoners and the cycles of a random permutation | 2/5 | 4/5 | free |
 
 ## Part III – Optimization
 
