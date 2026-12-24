@@ -12,7 +12,7 @@ Each project is given to only one group (see [GUIDELINES.md](GUIDELINES.md)). Ch
 | 4 | Ranking airports | Power iteration | free |
 | 5 | More data, worse results? | Lagrange polynomials | free |
 | 6 | A pendulum clock | Composite quadrature | free |
-| 7 | Influenza at school | Time stepping and fitting | free |
+| 7 | Influenza at school | Time stepping and fitting | **taken** |
 
 ## Part II – Probability
 
