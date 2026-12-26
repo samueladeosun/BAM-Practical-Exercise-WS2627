@@ -10,7 +10,7 @@ Each project is given to only one group (see [GUIDELINES.md](GUIDELINES.md)). Ch
 | 2 | The Keeling curve | Householder QR | **taken** |
 | 3 | Reading blurred text | Truncated SVD | **taken** |
 | 4 | Ranking airports | Power iteration | **taken** |
-| 5 | More data, worse results? | Lagrange polynomials | free |
+| 5 | More data, worse results? | Lagrange polynomials | **taken** |
 | 6 | A pendulum clock | Composite quadrature | free |
 | 7 | Influenza at school | Time stepping and fitting | **taken** |
 
@@ -21,7 +21,7 @@ Each project is given to only one group (see [GUIDELINES.md](GUIDELINES.md)). Ch
 | 1 | The coupon collector: how expensive is a sticker album? | **taken** |
 | 2 | How random is a random number generator? | **taken** |
 | 3 | Random walks and the gambler’s ruin | **taken** |
-| 4 | The number of comparisons in Quicksort | free |
+| 4 | The number of comparisons in Quicksort | **taken** |
 | 5 | Random graphs and the giant component | free |
 | 6 | 100 prisoners and the cycles of a random permutation | free |
 
