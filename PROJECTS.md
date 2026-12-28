@@ -23,7 +23,7 @@ Each project is given to only one group (see [GUIDELINES.md](GUIDELINES.md)). Ch
 | 3 | Random walks and the gambler’s ruin | **taken** |
 | 4 | The number of comparisons in Quicksort | **taken** |
 | 5 | Random graphs and the giant component | free |
-| 6 | 100 prisoners and the cycles of a random permutation | free |
+| 6 | 100 prisoners and the cycles of a random permutation | **taken** |
 
 ## Part III – Optimization
 
