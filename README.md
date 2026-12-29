@@ -47,7 +47,7 @@ There are two LaTeX templates in [report_template/](report_template/). Choose on
 - [`report_simple.tex`](report_template/report_simple.tex): a plain report with the required sections.
 - [`report_article.tex`](report_template/report_article.tex): an article layout with abstract, key words, and examples of an algorithm, figures with subfigures, a table and a theorem.
 
-Both compile with `pdflatex` or on Overleaf (upload the file and compile). You may use another layout as long as your report contains the same information.
+Both compile with `pdflatex` or on Overleaf (upload the template together with `ufr-logo-blue.pdf` and compile). To see what they look like, open the previews [report_simple.pdf](report_template/report_simple.pdf) and [report_article.pdf](report_template/report_article.pdf). You may use another layout as long as your report contains the same information.
 
 ## Data sources
 
