@@ -1,17 +1,36 @@
+% Simple report template for the BAM practical exercise, WS 2026/27.
+% At most 8 pages including figures.
+% Keep ufr-logo-blue.pdf in the same folder (on Overleaf: upload it together with this file).
 \documentclass[11pt,a4paper]{article}
-\usepackage[margin=2.5cm]{geometry}
+\usepackage[margin=2.5cm,top=2.9cm,headheight=1.3cm,headsep=0.5cm]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{graphicx}
 \usepackage{booktabs}
+\usepackage{fancyhdr}
 \usepackage{hyperref}
 
-\title{Project title}
-\author{First Name Surname \and First Name Surname}
-\date{Basics in Applied Mathematics, WS 2026/27\\
-      Part: Numerics / Probability / Optimization \quad Project: number and name}
+\newcommand{\mytitle}{Project title}
+\newcommand{\myauthors}{First Name Surname and First Name Surname}
+\newcommand{\myproject}{Part and project, e.g.\ Part I: Numerics, Project 4}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\raisebox{-0.25\height}{\includegraphics[height=0.95cm]{ufr-logo-blue}}}
+\fancyhead[R]{\small\begin{tabular}[b]{@{}r@{}}Basics in Applied Mathematics\\
+  Practical exercise, WS 2026/27\end{tabular}}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancyfoot[C]{\thepage}
 
 \begin{document}
-\maketitle
+
+\begin{center}
+  {\Large\bfseries \mytitle\par}
+  \vspace{0.8em}
+  {\normalsize \myauthors\par}
+  \vspace{0.3em}
+  {\small \myproject\par}
+\end{center}
+\vspace{1em}
 
 \section{Question}
 % What does the project ask? State the problem and the main question in your own words.
@@ -28,9 +47,9 @@
 % What do the results show? Do they agree with the theory? Limitations,
 % failures and what you would try next.
 
-\section*{Reproducibility}
+\section*{Reproducibility and use of AI tools}
 % How to reproduce the figures and tables: files, commands, random seeds.
-% State any use of AI tools and what you used them for.
+% State what you used AI tools for.
 
 \begin{thebibliography}{9}
 \bibitem{notes} Lecture notes, Basics in Applied Mathematics, WS 2026/27.
