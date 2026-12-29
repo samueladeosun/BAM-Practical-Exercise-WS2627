@@ -23,6 +23,7 @@
 
 ## Presentation
 
+- Presentations take place in the week **22–26 February 2027**. The exact days are announced on the course page.
 - 15 minutes, followed by 5 minutes of questions.
 - Both partners present, and both must be able to explain every part: the method, the code and the results.
 
