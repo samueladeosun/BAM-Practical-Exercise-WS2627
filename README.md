@@ -8,7 +8,7 @@ Course page: https://pfaffelh.github.io/hp/2026WS_BAM.html. All dates, the assig
 
 Each lecturer provides a list of projects. You work in groups of two. Each group is assigned one project, writes a joint report and gives a presentation. Passing the practical exercise is part of the Studienleistung for BAM.
 
-The practical exercise takes place after the end of the lecture period (13 February 2027). The exact dates will be announced on the course page.
+The practical exercise takes place after the end of the lecture period (13 February 2027). The report is due on Thursday 18 February 2027, and the presentations take place in the week 22–26 February 2027. The exact days of the presentations will be announced on the course page.
 
 ## Projects
 
