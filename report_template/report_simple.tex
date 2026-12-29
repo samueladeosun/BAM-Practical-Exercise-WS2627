@@ -7,7 +7,8 @@
 \usepackage{graphicx}
 \usepackage{booktabs}
 \usepackage{fancyhdr}
-\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!60!black]{hyperref}
 
 \newcommand{\mytitle}{Project title}
 \newcommand{\myauthors}{First Name Surname and First Name Surname}
@@ -33,23 +34,53 @@
 \vspace{1em}
 
 \section{Question}
-% What does the project ask? State the problem and the main question in your own words.
+State the question of your project in your own words and why it is
+interesting. Cite the lecture notes \cite{notes} or other sources where
+needed.
 
 \section{Method}
-% The model and the method you used, with the relevant results from the lecture
-% and their assumptions. Say which parts you implemented yourselves.
+Describe the model and the method you used, with the results from the
+lecture and their assumptions. Say which parts you implemented yourselves.
+Displayed equations are numbered, so that you can refer to them, as in
+\eqref{eq:example}:
+\begin{equation}\label{eq:example}
+  \mathbf{E}[T_n] = n \sum_{k=1}^{n} \frac{1}{k}.
+\end{equation}
 
 \section{Results}
-% Experiments, tables and figures. Label axes, give units, state error measures.
-% Each figure should be referred to and discussed in the text.
+Present your experiments with figures and tables. Every figure and table is
+referred to and discussed in the text, e.g.\ Figure~\ref{fig:example} and
+Table~\ref{tab:example}. Label axes, give units and state the error measure.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.6\linewidth]{example-image}
+\caption{Replace \texttt{example-image} by your own file, e.g.\
+\texttt{figures/result.pdf}.}
+\label{fig:example}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{A table with sample numbers.}
+\label{tab:example}
+\begin{tabular}{rcc}
+\toprule
+$n$ & simulation & theory \\
+\midrule
+$10$  & $29.4$  & $29.3$ \\
+$100$ & $518.2$ & $518.7$ \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 \section{Discussion}
-% What do the results show? Do they agree with the theory? Limitations,
-% failures and what you would try next.
+What do the results show, and do they agree with the theory? Discuss
+limitations, failures and what you would try next.
 
 \section*{Reproducibility and use of AI tools}
-% How to reproduce the figures and tables: files, commands, random seeds.
-% State what you used AI tools for.
+Link to your repository and say how to reproduce each figure and table
+(files, commands, random seeds). State what you used AI tools for.
 
 \begin{thebibliography}{9}
 \bibitem{notes} Lecture notes, Basics in Applied Mathematics, WS 2026/27.
