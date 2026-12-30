@@ -30,6 +30,6 @@ Each project is given to only one group (see [GUIDELINES.md](GUIDELINES.md)). Ch
 | Track | Project | Status |
 |---|---|---|
 | I | Hand-Written Digits Classification with Stochastic Gradient Descent | **taken** |
-| II | The Hanging Chain Problem with the Conjugate Gradient Method | free |
+| II | The Hanging Chain Problem with the Conjugate Gradient Method | **taken** |
 | III | Image Denoising with the Conjugate Gradient Method | **taken** |
 | IV | Coulomb Crystals: Trapped Charges and the Heavy-Ball Method | free |
